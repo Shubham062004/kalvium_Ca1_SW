@@ -1,0 +1,10 @@
+const {isValidPositiveNumber} = require('./functions.js');
+console.log('3.14 ->', isValidPositiveNumber('3.14'));
+console.log('0 ->', isValidPositiveNumber('0'));
+console.log('-1 ->', isValidPositiveNumber('-1'));
+console.log("'  ' ->", isValidPositiveNumber('  '));
+console.log('5e2 ->', isValidPositiveNumber('5e2'));
+console.log('null ->', isValidPositiveNumber(null));
+console.log('42 ->', isValidPositiveNumber(42));
+console.log('NaN ->', isValidPositiveNumber(NaN));
+console.log('Infinity ->', isValidPositiveNumber(Infinity));
